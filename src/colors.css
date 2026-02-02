@@ -1,0 +1,297 @@
+/* ============================================
+   COLOR SCHEME - CSS Custom Properties
+   ============================================ */
+
+/* ============================================
+   DEFAULT FALLBACK (when no data-theme is set)
+   Uses midnight theme as default
+   ============================================ */
+:root {
+  --bg-primary: #18181b;
+  --bg-secondary: #0f0f11;
+  --bg-tertiary: #27272a;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-input: rgba(0, 0, 0, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #3b82f6;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-tertiary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #58a6ff;
+  --accent-secondary: #3b82f6;
+  --accent-tertiary: #60a5fa;
+  --accent-hover: #79b8ff;
+
+  --status-success-bg: rgba(34, 197, 94, 0.15);
+  --status-success-text: #22c55e;
+  --status-warning-bg: rgba(234, 179, 8, 0.15);
+  --status-warning-text: #eab308;
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-text: #ef4444;
+  --status-neutral-bg: rgba(113, 113, 122, 0.15);
+  --status-neutral-text: #71717a;
+
+  --widget-countdown-1: #58a6ff;
+  --widget-countdown-2: #3fb950;
+  --widget-countdown-3: #d29922;
+  --widget-countdown-4: #f85149;
+  --widget-countdown-5: #a371f7;
+  --widget-countdown-6: #ff7b72;
+
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --backdrop-blur: blur(8px);
+}
+
+/* ============================================
+   THEME 1: MIDNIGHT DARK (Default)
+   Deep blue-black tones with blue accents
+   ============================================ */
+[data-theme="midnight"] {
+  --bg-primary: #18181b;
+  --bg-secondary: #0f0f11;
+  --bg-tertiary: #27272a;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-input: rgba(0, 0, 0, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #3b82f6;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-tertiary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #58a6ff;
+  --accent-secondary: #3b82f6;
+  --accent-tertiary: #60a5fa;
+  --accent-hover: #79b8ff;
+
+  --status-success-bg: rgba(34, 197, 94, 0.15);
+  --status-success-text: #22c55e;
+  --status-warning-bg: rgba(234, 179, 8, 0.15);
+  --status-warning-text: #eab308;
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-text: #ef4444;
+  --status-neutral-bg: rgba(113, 113, 122, 0.15);
+  --status-neutral-text: #71717a;
+
+  --widget-countdown-1: #58a6ff;
+  --widget-countdown-2: #3fb950;
+  --widget-countdown-3: #d29922;
+  --widget-countdown-4: #f85149;
+  --widget-countdown-5: #a371f7;
+  --widget-countdown-6: #ff7b72;
+
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --backdrop-blur: blur(8px);
+}
+
+/* ============================================
+   THEME 2: CRISP LIGHT
+   Clean whites and grays with blue accents
+   ============================================ */
+[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --bg-tertiary: #e4e4e7;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+  --bg-input: rgba(0, 0, 0, 0.05);
+  --bg-hover: rgba(0, 0, 0, 0.03);
+  --bg-active: rgba(0, 0, 0, 0.06);
+
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-default: rgba(0, 0, 0, 0.15);
+  --border-strong: rgba(0, 0, 0, 0.25);
+  --border-focus: #3b82f6;
+
+  --text-primary: #18181b;
+  --text-secondary: #27272a;
+  --text-tertiary: #3f3f46;
+  --text-muted: #71717a;
+  --text-faint: #a1a1aa;
+
+  --accent-primary: #2563eb;
+  --accent-secondary: #3b82f6;
+  --accent-tertiary: #1d4ed8;
+  --accent-hover: #1e40af;
+
+  --status-success-bg: rgba(22, 163, 74, 0.1);
+  --status-success-text: #16a34a;
+  --status-warning-bg: rgba(202, 138, 4, 0.1);
+  --status-warning-text: #ca8a04;
+  --status-error-bg: rgba(220, 38, 38, 0.1);
+  --status-error-text: #dc2626;
+  --status-neutral-bg: rgba(82, 82, 91, 0.1);
+  --status-neutral-text: #52525b;
+
+  --widget-countdown-1: #3b82f6;
+  --widget-countdown-2: #10b981;
+  --widget-countdown-3: #f59e0b;
+  --widget-countdown-4: #ef4444;
+  --widget-countdown-5: #8b5cf6;
+  --widget-countdown-6: #f43f5e;
+
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --backdrop-blur: blur(8px);
+}
+
+/* ============================================
+   THEME 3: ROYAL PURPLE
+   Dark purple tones with violet accents
+   ============================================ */
+[data-theme="purple"] {
+  --bg-primary: #1a1625;
+  --bg-secondary: #120e1a;
+  --bg-tertiary: #251f33;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-input: rgba(0, 0, 0, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #8b5cf6;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-tertiary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #a78bfa;
+  --accent-secondary: #8b5cf6;
+  --accent-tertiary: #a78bfa;
+  --accent-hover: #c4b5fd;
+
+  --status-success-bg: rgba(34, 197, 94, 0.15);
+  --status-success-text: #22c55e;
+  --status-warning-bg: rgba(234, 179, 8, 0.15);
+  --status-warning-text: #eab308;
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-text: #ef4444;
+  --status-neutral-bg: rgba(113, 113, 122, 0.15);
+  --status-neutral-text: #71717a;
+
+  --widget-countdown-1: #a78bfa;
+  --widget-countdown-2: #34d399;
+  --widget-countdown-3: #fbbf24;
+  --widget-countdown-4: #f87171;
+  --widget-countdown-5: #f472b6;
+  --widget-countdown-6: #fb923c;
+
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --backdrop-blur: blur(8px);
+}
+
+/* ============================================
+   THEME 4: FOREST GREEN
+   Dark nature tones with emerald accents
+   ============================================ */
+[data-theme="forest"] {
+  --bg-primary: #1a1f16;
+  --bg-secondary: #121a12;
+  --bg-tertiary: #252f23;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-input: rgba(0, 0, 0, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #22c55e;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-tertiary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #4ade80;
+  --accent-secondary: #22c55e;
+  --accent-tertiary: #4ade80;
+  --accent-hover: #86efac;
+
+  --status-success-bg: rgba(34, 197, 94, 0.15);
+  --status-success-text: #22c55e;
+  --status-warning-bg: rgba(234, 179, 8, 0.15);
+  --status-warning-text: #eab308;
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-text: #ef4444;
+  --status-neutral-bg: rgba(113, 113, 122, 0.15);
+  --status-neutral-text: #71717a;
+
+  --widget-countdown-1: #4ade80;
+  --widget-countdown-2: #2dd4bf;
+  --widget-countdown-3: #fbbf24;
+  --widget-countdown-4: #f87171;
+  --widget-countdown-5: #a78bfa;
+  --widget-countdown-6: #fb7185;
+
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --backdrop-blur: blur(8px);
+}
+
+/* ============================================
+   THEME 5: OCEAN BLUE
+   Deep ocean blues with cyan accents
+   ============================================ */
+[data-theme="ocean"] {
+  --bg-primary: #0c161f;
+  --bg-secondary: #080f18;
+  --bg-tertiary: #152030;
+  --bg-overlay: rgba(0, 0, 0, 0.75);
+  --bg-input: rgba(0, 0, 0, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.05);
+  --bg-active: rgba(255, 255, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #06b6d4;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-tertiary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #22d3ee;
+  --accent-secondary: #06b6d4;
+  --accent-tertiary: #22d3ee;
+  --accent-hover: #67e8f9;
+
+  --status-success-bg: rgba(34, 197, 94, 0.15);
+  --status-success-text: #22c55e;
+  --status-warning-bg: rgba(234, 179, 8, 0.15);
+  --status-warning-text: #eab308;
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-text: #ef4444;
+  --status-neutral-bg: rgba(113, 113, 122, 0.15);
+  --status-neutral-text: #71717a;
+
+  --widget-countdown-1: #22d3ee;
+  --widget-countdown-2: #34d399;
+  --widget-countdown-3: #fbbf24;
+  --widget-countdown-4: #f87171;
+  --widget-countdown-5: #c084fc;
+  --widget-countdown-6: #fb923c;
+
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --backdrop-blur: blur(8px);
+}
